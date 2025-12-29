@@ -1,0 +1,17 @@
+.workflow-connection__line {
+  stroke: #666;
+  transition: stroke 0.2s ease;
+}
+
+.workflow-connection:hover .workflow-connection__line {
+  stroke: #2196f3;
+  stroke-width: 3;
+}
+
+.workflow-connection__label {
+  font-size: 11px;
+  font-weight: 600;
+  fill: #ff9800;
+  pointer-events: none;
+}
+
